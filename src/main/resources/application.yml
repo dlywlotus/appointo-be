@@ -1,0 +1,13 @@
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: https://dlywlotus.jp.auth0.com/
+          audiences: https://appointo.com
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
